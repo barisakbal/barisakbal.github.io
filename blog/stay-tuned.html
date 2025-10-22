@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stay tuned — new things are coming!</title>
+  <meta name="description" content="Something new is coming soon — stay tuned." />
+  <meta property="og:title" content="Stay tuned — new things are coming!" />
+  <meta property="og:description" content="Something new is coming soon — stay tuned." />
+  <meta property="og:type" content="article" />
+  <link rel="canonical" href="https://barisakbal.github.io/blog/stay-tuned.html" />
+  <link rel="icon" href="/assets/favicon.ico" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['ui-sans-serif','system-ui','-apple-system','Segoe UI','Roboto','Inter','Arial'] },
+          maxWidth: { content: '72rem' }
+        }
+      }
+    }
+  </script>
+  <script>
+    const k='theme';let s=localStorage.getItem(k);
+    if(s===null){localStorage.setItem(k,'dark');s='dark';}
+    if(s==='dark'){document.documentElement.classList.add('dark');}
+    else{document.documentElement.classList.remove('dark');}
+  </script>
+  <style>html{-webkit-font-smoothing:antialiased;}</style>
+</head>
+<body class="bg-white text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100">
+  <div class="mx-auto max-w-content px-6 py-8">
+    <header class="flex items-center justify-between">
+      <a href="/blog/" class="font-semibold tracking-tight text-lg">Baris Akbal</a>
+      <nav class="flex items-center gap-4 text-sm">
+        <a class="opacity-80 hover:opacity-100" href="/blog/">Blog</a>
+        <button aria-label="Toggle dark mode" class="rounded-md border px-2 py-1 text-xs opacity-80 hover:opacity-100" onclick="const c=document.documentElement.classList;c.toggle('dark');localStorage.setItem('theme',c.contains('dark')?'dark':'light');">🌓</button>
+      </nav>
+    </header>
+
+    <article class="mt-14">
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Stay tuned — new things are coming!</h1>
+      <p class="mt-3 text-sm opacity-70">Published <time datetime="2025-10-22">October 22, 2025</time></p>
+
+      <div class="mt-8 space-y-6 leading-relaxed text-zinc-600 dark:text-zinc-300">
+        <p>Hey there!</p>
+
+        <p>I’m currently working on something exciting.</p>
+
+
+        <p>For now, stay tuned.</p>
+
+        <p>See you soon,<br>Baris</p>
+      </div>
+    </article>
+
+    <footer class="mt-20 border-t pt-6 text-sm opacity-70">
+      <p>© <span id="y"></span> Baris Akbal</p>
+    </footer>
+  </div>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
